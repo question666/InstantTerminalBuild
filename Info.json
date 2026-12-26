@@ -1,0 +1,25 @@
+{
+  "ModName": "终端自动完工（自由动作+MOF可选/手动终端开关）/ Instant Terminal Build: Free Actions & MOF",
+  "PackageName": "InstantTerminalBuild",
+  "Thumbnail": "thumbnail.png",
+  "Version": "1.13.2",
+  "DebugMode": false,
+  "MinRevision": 82182,
+  "Author": "MuMu",
+  "Dependencies": [
+    "UE4SSExperimentalPW"
+  ],
+  "Tags": [
+    "UE4SS",
+    "Utilities",
+    "Gameplay"
+  ],
+  "InstallRule": [
+    {
+      "Type": "Lua",
+      "Targets": [
+        "./Scripts"
+      ]
+    }
+  ]
+}
